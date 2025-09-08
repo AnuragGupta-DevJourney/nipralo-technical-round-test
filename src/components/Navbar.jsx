@@ -1,0 +1,61 @@
+import React, { useState } from "react";
+
+function Navbar() {
+  const [isOpenMenu, setIsOpenMenu] = useState(false);
+
+  return (
+    <header className="w-full bg-black text-white py-2 px-6  border-b border-slate-200 relative ">
+      <nav className="container mx-auto flex justify-between items-center flex-wrap ">
+        {/* logo */}
+        <div>
+          <h1 className="text-3xl font-bold">
+            <span>Port</span>
+            <span className="text-blue-500">folio</span>
+          </h1>
+        </div>
+        {/* navlinks */}
+
+        <div>
+          {/* hamberger for mobile */}
+
+          <button
+          onClick={() => setIsOpenMenu(!isOpenMenu)}
+          className="md:hidden text-5xl">≡</button>
+          <ul
+            className={`flex justify-center items-center gap-3 text-xl font-semibold flex-wrap
+          max-sm:absolute max-sm:justify-start max-sm:${!isOpenMenu ? "translate-x-[-100%]" : "translate-x-0"}
+          transition-all duration-300
+          max-sm:top-14 max-sm:items-start max-sm:p-4 max-sm:mh-screen
+          max-sm:left-0 max-sm:flex-col max-sm:bg-black max-sm:w-full max-sm:border max-sm:shadow-white max-sm:shadow max-sm:border-slate-200
+          max-sm:z-40
+          `}
+          >
+            <li>
+              <a href="/">Home</a>
+            </li>
+            <li>
+              <a href="#about">About</a>
+            </li>
+            <li>
+              <a href="#skills">Skills</a>
+            </li>
+            <li>
+              <a href="#project">Projects</a>
+            </li>
+            <li>
+              <a href="#testimonials">Testimonials</a>
+            </li>
+            <li>
+              <a href="#services">Services</a>
+            </li>
+            <li>
+              <a href="#contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+  );
+}
+
+export default Navbar;
