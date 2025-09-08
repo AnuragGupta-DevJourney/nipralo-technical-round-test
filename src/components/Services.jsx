@@ -35,7 +35,7 @@ function Services() {
   ];
 
   return (
-    <section id="services">
+    <section id="services" className="container mx-auto">
       <h4 className="text-4xl font-bold border-b-2 w-fit border-b-blue-500">
         Our Services
       </h4>
@@ -44,7 +44,8 @@ function Services() {
             const {serviceName,description,startingPrice} = service
           return (
             <div key={i} className="p-2 rounded-md bg-slate-900">
-              <h5 className="text-blue-500 text-2xl font-semibold pb-2"> {serviceName} </h5>
+              <h5 className="text-blue-500 text-2xl font-semibold pb-2">   
+               {i+1}.  {serviceName} </h5>
               <p>
                 {description}
               </p>

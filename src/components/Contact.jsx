@@ -26,7 +26,7 @@ function Contact() {
   }
 
   return (
-    <section id="contact">
+    <section id="contact" className="container mx-auto">
       <div className="grid grid-cols-2 content-center gap-3 py-16 max-sm:grid-cols-1 max-sm:gap-6">
         {/* left part */}
         <div>

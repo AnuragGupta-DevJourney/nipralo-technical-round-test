@@ -41,7 +41,7 @@ function Project() {
   ];
 
   return (
-    <section id="project">
+    <section id="project" className="container mx-auto">
       <h4 className="text-4xl font-bold border-b-2 mb-3 w-fit border-b-blue-500">
         Projects 
       </h4>

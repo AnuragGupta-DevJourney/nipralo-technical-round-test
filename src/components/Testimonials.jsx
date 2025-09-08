@@ -46,7 +46,7 @@ function Testimonials() {
 
   return (
     <>
-      <section id="testimonials" className="py-16">
+      <section id="testimonials" className="py-16 container mx-auto">
         <h4 className="text-4xl font-bold border-b-2 w-fit mb-3 border-b-blue-500">
           Our Patners Testimonials
         </h4>
