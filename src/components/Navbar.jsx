@@ -19,14 +19,17 @@ function Navbar() {
           {/* hamberger for mobile */}
 
           <button
-          onClick={() => setIsOpenMenu(!isOpenMenu)}
+          onClick={() => {setIsOpenMenu(!isOpenMenu)
+            console.log(isOpenMenu)
+          }}
           className="md:hidden text-5xl">≡</button>
           <ul
             className={`flex justify-center items-center gap-3 text-xl font-semibold flex-wrap
-          max-sm:absolute max-sm:justify-start max-sm:${!isOpenMenu ? "translate-x-[-100%]" : "translate-x-0"}
+          max-sm:absolute max-sm:justify-start ${isOpenMenu ? "max-sm:left-0" : "max-sm:-left-[100%]"}
           transition-all duration-300
+          max-sm:w-full
           max-sm:top-14 max-sm:items-start max-sm:p-4 max-sm:mh-screen
-          max-sm:left-0 max-sm:flex-col max-sm:bg-black max-sm:w-full max-sm:border max-sm:shadow-white max-sm:shadow max-sm:border-slate-200
+         max-sm:flex-col max-sm:bg-black  max-sm:border max-sm:shadow-white max-sm:shadow max-sm:border-r-slate-200
           max-sm:z-40
           `}
           >
