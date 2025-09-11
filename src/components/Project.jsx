@@ -45,7 +45,7 @@ function Project() {
       <h4 className="text-4xl font-bold border-b-2 mb-3 w-fit border-b-blue-500">
         Projects 
       </h4>
-      <div className="flex justify-center flex-wrap gap-6">
+      <div className="flex justify-center md:justify-between flex-wrap gap-6">
         {projectResources?.map((project, i) => {
           const {
             title,
@@ -57,7 +57,7 @@ function Project() {
           return (
             <div
               key={i}
-              className="w-[350px] rounded-md shadow-slate-300 bg-slate-900 shadow-md p-2"
+              className="lg:w-[350px] md:w-[340px] rounded-md shadow-slate-300 bg-slate-900 shadow-md p-2"
             >
               {/* image */}
               <div>

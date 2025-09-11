@@ -46,8 +46,8 @@ function Footer() {
             </ul>
           </div>
         </div>
-        <p className="py-4 text-slate-300 text-center">
-          All Copy right reserved@2025
+        <p className="py-4 text-slate-300 text-center italic">
+          All Copyright reserved@2025
         </p>
       </div>
     </footer>

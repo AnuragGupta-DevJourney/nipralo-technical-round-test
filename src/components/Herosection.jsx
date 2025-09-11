@@ -3,11 +3,11 @@ import React from 'react'
 function Herosection() {
   return (
     <div className='container mx-auto py-3'>
-        <div className='flex justify-center gap-16 items-center flex-wrap max-sm:gap-6'>
+        <div className='flex justify-center gap-8 xl:gap-16 items-center max-md:flex-wrap '>
             {/* left section */}
             <div>
                 <h2 className='text-5xl font-semibold max-sm:text-center '>Hello👋! I am Anurag Gupta</h2>
-                <h2 className='text-4xl font-medium pl-4 max-sm:pl-0 max-sm:text-2xl'>
+                <h2 className='text-4xl font-medium pl-4 max-sm:pl-0 max-sm:text-2xl max-sm:text-center max-sm:mt-2'>
                     <span className='text-blue-500'>I am a Frontend Developer</span> <br />
                     <span className='text-slate-200 font-semibold'>& MERN Stack Developer</span>
                 </h2>

@@ -39,7 +39,7 @@ function Services() {
       <h4 className="text-4xl font-bold border-b-2 w-fit border-b-blue-500">
         Our Services
       </h4>
-      <div className="grid grid-cols-4 gap-5 max-md:grid-cols-2 max-sm:grid-cols-1">
+      <div className="grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5 max-md:grid-cols-2 max-sm:grid-cols-1 ">
         {servicesResources?.map((service,i) => {
             const {serviceName,description,startingPrice} = service
           return (

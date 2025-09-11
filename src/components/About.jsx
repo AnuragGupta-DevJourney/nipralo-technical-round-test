@@ -3,15 +3,15 @@ import React from "react";
 function About() {
   return (
     <section id="about" className="container mx-auto max-sm:py-3 py-8">
-      <div className="flex max-md:flex-wrap justify-center flex-row-reverse gap-16 items-start max-md:px-3">
+      <div className="flex max-lg:flex-wrap justify-center max-lg:flex-row-reverse gap-16 items-start max-md:px-3">
         {/* left section */}
-        <div className="min-w-[350px] grow sm:mt-3">
+        <div className="sm:min-w-[350px] grow sm:mt-3 max-sm:te">
             <h2 className="font-medium italic text-blue-300">Something About me....</h2>
           <h2 className="text-5xl max-sm:text-4xl font-semibold">Hello👋! I am Anurag Gupta</h2>
-          <h2 className="text-4xl max-sm:text-2xl max-sm:pl-0 font-medium pl-4">
+          <h2 className="text-4xl max-sm:text-xl max-sm:pl-0 font-medium pl-4">
             <span className="text-blue-500">I Have Completed My Bacheloers Degree</span>{" "}
             <br />
-            <span className="text-slate-200 font-semibold">
+            <span className="text-slate-200 font-semibold max-sm:text-[16px]">
               "Passionated About The Technology"
             </span>
           </h2>

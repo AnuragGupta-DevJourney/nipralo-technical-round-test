@@ -22,7 +22,7 @@ function Testimonials() {
       personImageurl:
         "https://media.istockphoto.com/id/2151669184/vector/vector-flat-illustration-in-grayscale-avatar-user-profile-person-icon-gender-neutral.jpg?s=612x612&w=0&k=20&c=UEa7oHoOL30ynvmJzSCIPrwwopJdfqzBs0q69ezQoM8=",
       location: "Shahad,Kalyn.",
-      name: "Manish Patil",
+      name: "Habib khan",
       review:
         " Lorem, ipsum dolor sit amet consectetur adipisicing elit. Explicabo repellendus dolorum repellat ipsam tenetur quasi cupiditate earumconsectetur minima ex! Quas adipisci tenetur natus deleniti endis. Suscipit placeat eligendi praesentium!",
     },
@@ -51,7 +51,7 @@ function Testimonials() {
           Our Patners Testimonials
         </h4>
 
-        <div className="grid-cols-4 grid gap-6 max-md:grid-cols-2 max-sm:grid-cols-1">
+        <div className="xl:grid-cols-4 md:grid-cols-3 grid gap-6 max-md:grid-cols-2 max-sm:grid-cols-1">
           {testimonialResources?.map((test, i) => {
             const { personImageurl, name, review, location } = test;
             return (
